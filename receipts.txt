@@ -1,0 +1,21 @@
+
+----- Tesla Shares Pizza -----
+Elon's Pizza         $13000000000000.99
+1x Gold Flakes       $750000.00
+1x Caviar            $1000.50
+1x Onion             $150.50
+1x Olive             $120.00
+1x Sausage           $100.00
+TOTAL: $13000000751371.99
+PAID: $130000000751371.98
+CHANGE: $117000000000000.00
+
+----- Berkshire Sub Shop -----
+12 Inch Sub          $10.99
+1x Extra Meat        $2.00
+1x Provolone         $0.75
+1x Peppers           $0.50
+1x Bacon             $1.50
+TOTAL: $15.74
+PAID: $20.00
+CHANGE: $4.26

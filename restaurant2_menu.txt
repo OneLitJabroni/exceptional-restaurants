@@ -1,0 +1,7 @@
+Berkshire Sub Shop
+BASE,6 Inch Sub,6.99
+BASE,12 Inch Sub,10.99
+ADDON,Extra Meat,2.00
+ADDON,Provolone,0.75
+ADDON,Peppers,0.50
+ADDON,Bacon,1.50

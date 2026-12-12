@@ -1,0 +1,9 @@
+Tesla Shares Pizza
+BASE,Millionaire Pizza,8000000.99
+BASE,Billionaire Pizza,1000000000.99
+BASE,Elon's Pizza,13000000000000.99
+ADDON,Gold Flakes,750000.00
+ADDON,Caviar,1000.50
+ADDON,Onion,150.50
+ADDON,Olive,120.00
+ADDON,Sausage,100.00
